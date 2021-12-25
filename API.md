@@ -3,7 +3,8 @@
 
 # Base URL: http://appleptr16.com:8082/ambrosia
 
-## Transaction
+***
+
 ### ItemMetaUpload upload a transaction
 #### POST
 #### URL = `/transaction/submit/meta`
@@ -11,3 +12,14 @@
 ##### password = {the password given to you}
 #### Body
 ##### Json from the example at [todo insert link here]
+
+***
+
+### ItemImageUpload upload a transaction
+#### POST
+#### URL = `/transaction/submit/image`
+#### Parameters
+##### password = {the password given to you}
+##### id = {the id returned by ItemMetaUpload}
+#### Body
+##### a png of the image
