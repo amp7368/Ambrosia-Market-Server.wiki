@@ -5,9 +5,9 @@
 ## http://appleptr16.com:8082/ambrosia`
 
 # Transaction
-> **POST**
-> **URL = "/transaction/submit/meta"**
-> Parameters
+> ### POST
+> ### URL = "/transaction/submit/meta"
+> ## Parameters
 > > password = {the password given to you}
 > Body
 > > Json from the example at [todo insert link here]
