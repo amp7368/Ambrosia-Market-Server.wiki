@@ -1,12 +1,12 @@
-The port may be moved to 8080 later.
-http may turn to https later
+### The port may be moved to 8080 later.
+### http may turn to https later
 
 # Base URL:
-`http://appleptr16.com:8082/ambrosia`
+## http://appleptr16.com:8082/ambrosia`
 
 # Transaction
-> POST
-> URL = "/transaction/submit/meta"
+> **POST**
+> **URL = "/transaction/submit/meta"**
 > Parameters
 > > password = {the password given to you}
 > Body
