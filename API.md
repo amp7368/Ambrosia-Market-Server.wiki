@@ -1,8 +1,7 @@
 ### The port may be moved to 8080 later.
 ### http may turn to https later
 
-# Base URL:
-## http://appleptr16.com:8082/ambrosia
+# Base URL: http://appleptr16.com:8082/ambrosia
 
 ## Transaction
 ### ItemMetaUpload upload a transaction
